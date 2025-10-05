@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:key="pref_category_general"
+        android:title="@string/pref_header_general"
+        app:iconSpaceReserved="false">
+
+        <ListPreference
+            android:defaultValue="en"
+            android:entries="@array/language_entries"
+            android:entryValues="@array/language_values"
+            android:key="language"
+            android:title="@string/pref_title_language"
+            android:summary="@string/pref_summary_language"
+            app:iconSpaceReserved="false" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="notifications"
+            android:title="@string/pref_title_notifications"
+            android:summary="@string/pref_summary_notifications"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="pref_category_data"
+        android:title="@string/pref_header_data"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="auto_save"
+            android:title="@string/pref_title_auto_save"
+            android:summary="@string/pref_summary_auto_save"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="clear_data"
+            android:title="@string/pref_title_clear_data"
+            android:summary="@string/pref_summary_clear_data"
+            app:iconSpaceReserved="false">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:targetClass="com.imburocare.rwanda.ui.settings.SettingsActivity"
+                android:targetPackage="com.imburocare.rwanda" />
+        </Preference>
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="pref_category_about"
+        android:title="@string/pref_header_about"
+        app:iconSpaceReserved="false">
+
+        <Preference
+            android:key="version"
+            android:title="@string/pref_title_version"
+            android:summary="@string/pref_summary_version"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="feedback"
+            android:title="@string/pref_title_feedback"
+            android:summary="@string/pref_summary_feedback"
+            app:iconSpaceReserved="false">
+            <intent
+                android:action="android.intent.action.SENDTO"
+                android:data="mailto:support@imburocare.rwanda" />
+        </Preference>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

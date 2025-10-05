@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Include all files in the shared preferences directory -->
+        <include domain="sharedpref" path="."/>
+        
+        <!-- Include all files in the database directory -->
+        <include domain="database" path="."/>
+        
+        <!-- Include all files in the external files directory -->
+        <include domain="external" path="."/>
+        
+        <!-- Exclude any sensitive data if needed -->
+        <!-- <exclude domain="sharedpref" path="secret_preferences.xml"/> -->
+    </cloud-backup>
+</data-extraction-rules>

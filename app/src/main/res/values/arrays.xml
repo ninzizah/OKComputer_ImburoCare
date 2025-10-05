@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="language_entries">
+        <item>@string/language_english</item>
+        <item>@string/language_kinyarwanda</item>
+        <item>@string/language_french</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>en</item>
+        <item>rw</item>
+        <item>fr</item>
+    </string-array>
+
+    <string-array name="severity_levels">
+        <item>LOW</item>
+        <item>MEDIUM</item>
+        <item>HIGH</item>
+        <item>CRITICAL</item>
+    </string-array>
+
+    <string-array name="severity_kinyarwanda">
+        <item>Nike</item>
+        <item>Ihuriro</item>
+        <item>Rurenzya</item>
+        <item>Rurenzya rwikabije</item>
+    </string-array>
+
+    <!-- Common Rwandan crops -->
+    <string-array name="rwandan_crops">
+        <item>Tomato</item>
+        <item>Potato</item>
+        <item>Maize</item>
+        <item>Beans</item>
+        <item>Cassava</item>
+        <item>Banana</item>
+        <item>Coffee</item>
+        <item>Tea</item>
+        <item>Sorghum</item>
+        <item>Sweet Potato</item>
+    </string-array>
+
+    <string-array name="rwandan_crops_kinyarwanda">
+        <item>Inyanya</item>
+        <item>Ikirayi</item>
+        <item>Ikigori</item>
+        <item>Ibishyimbo</item>
+        <item>Umunyaruwa</item>
+        <item>Umusozi</item>
+        <item>Ikawa</item>
+        <item>Iti</item>
+        <item>Amacere</item>
+        <item>Impombo</item>
+    </string-array>
+</resources>

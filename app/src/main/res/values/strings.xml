@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">ImburoCare Rwanda</string>
+    
+    <!-- Main Activity -->
+    <string name="analyze_plant">Analyze Plant</string>
+    <string name="no_analysis_yet">No analysis yet</string>
+    <string name="tap_camera_to_start">Tap the camera button to start analyzing your plants</string>
+    <string name="retry">Retry</string>
+    
+    <!-- Camera Activity -->
+    <string name="capture">Capture</string>
+    <string name="switch_camera">Switch Camera</string>
+    <string name="close">Close</string>
+    <string name="position_plant_in_frame">Position the plant in the frame and tap capture</string>
+    
+    <!-- Analysis Results -->
+    <string name="description">Description</string>
+    <string name="symptoms">Symptoms</string>
+    <string name="treatment">Treatment</string>
+    <string name="prevention">Prevention</string>
+    <string name="recommended_pesticides">Recommended Pesticides</string>
+    <string name="care_instructions">Care Instructions</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="get_more_recommendations">Get More Recommendations</string>
+    
+    <!-- History Activity -->
+    <string name="search_analysis">Search analysis history…</string>
+    <string name="all">All</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="critical">Critical</string>
+    <string name="no_analysis_history">No analysis history</string>
+    <string name="start_analyzing_plants">Start analyzing plants to see your history here</string>
+    
+    <!-- Common -->
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    
+    <!-- Menu -->
+    <string name="menu_history">History</string>
+    <string name="menu_settings">Settings</string>
+    
+    <!-- Settings -->
+    <string name="title_activity_settings">Settings</string>
+    
+    <!-- General settings -->
+    <string name="pref_header_general">General</string>
+    <string name="pref_title_language">Language</string>
+    <string name="pref_summary_language">Choose your preferred language</string>
+    <string name="pref_title_notifications">Notifications</string>
+    <string name="pref_summary_notifications">Enable or disable notifications</string>
+    
+    <!-- Data settings -->
+    <string name="pref_header_data">Data & Storage</string>
+    <string name="pref_title_auto_save">Auto Save Results</string>
+    <string name="pref_summary_auto_save">Automatically save analysis results</string>
+    <string name="pref_title_clear_data">Clear All Data</string>
+    <string name="pref_summary_clear_data">Delete all saved analyses</string>
+    
+    <!-- About -->
+    <string name="pref_header_about">About</string>
+    <string name="pref_title_version">Version</string>
+    <string name="pref_summary_version">1.0.0</string>
+    <string name="pref_title_feedback">Send Feedback</string>
+    <string name="pref_summary_feedback">Help us improve the app</string>
+    
+    <!-- Language options -->
+    <string name="language_english">English</string>
+    <string name="language_kinyarwanda">Kinyarwanda</string>
+    <string name="language_french">French</string>
+    
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera Permission Required</string>
+    <string name="camera_permission_rationale">This app needs camera access to capture plant images for disease analysis.</string>
+    <string name="camera_permission_denied">Camera Permission Denied</string>
+    <string name="camera_permission_denied_message">Camera permission is required to use this feature. Please enable it in app settings.</string>
+    <string name="open_settings">Open Settings</string>
+    
+    <!-- Error messages -->
+    <string name="error_camera_capture">Failed to capture image. Please try again.</string>
+    <string name="error_analysis_failed">Analysis failed</string>
+    <string name="error_network">Network error occurred</string>
+    <string name="error_unknown">Unknown error occurred</string>
+    
+    <!-- Success messages -->
+    <string name="analysis_saved">Analysis saved successfully</string>
+    <string name="image_captured">Image captured successfully</string>
+    
+    <!-- Rwandan agricultural context -->
+    <string name="rwanda_farming_info">This app is specifically designed for Rwandan farmers and agricultural conditions.</string>
+    <string name="local_support">For local support, contact your agricultural extension officer.</string>
+    <string name="farming_cooperatives">Connect with local farming cooperatives for additional assistance.</string>
+    
+</resources>
